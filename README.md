@@ -13,11 +13,11 @@ A real-time, two-player typing race. Two people join the same room, a synced cou
 ## Run it locally
 
 # 1. Start the server (http://localhost:3001)
-cd typeracer-server
-npm install
-node index.js
+- cd typeracer-server
+- npm install
+- node index.js
 
 # 2. In a second terminal, start the client
-cd typeracer-client
-npm install
-npm run dev
+- cd typeracer-client
+- npm install
+- npm run dev
